@@ -1,0 +1,28 @@
+{
+  "name": "내 주변 통합 찾기",
+  "short_name": "통합찾기",
+  "description": "맛집 · 디저트/카페 · 학원을 한 번에 찾아보는 내 주변 통합 찾기",
+  "lang": "ko",
+  "dir": "ltr",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#faf8f5",
+  "theme_color": "#ff6b3d",
+  "categories": ["food", "education", "travel", "lifestyle"],
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    },
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "maskable"
+    }
+  ]
+}
